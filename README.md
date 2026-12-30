@@ -116,6 +116,25 @@ NutriServe is a web-based Restaurant Management and Point of Sale (POS) System d
 <img width="1916" height="1008" alt="image" src="https://github.com/user-attachments/assets/3183a9ab-3dab-4627-9091-525fb907bc9b" />
 <img width="1912" height="1013" alt="image" src="https://github.com/user-attachments/assets/1c968c03-8e27-4881-8224-4faba8ca32e8" />
 
+## Customer Profile Page
+
+<img width="1917" height="1010" alt="image" src="https://github.com/user-attachments/assets/86c41cfd-60a4-46d2-9a8c-c925a46658e2" />
+<img width="1917" height="1010" alt="image" src="https://github.com/user-attachments/assets/5e5ee500-f5cc-4524-bafe-83fb8739a490" />
+
+## Diet Plan
+
+<img width="1913" height="1006" alt="image" src="https://github.com/user-attachments/assets/2bb2a662-0ede-4c86-ab6b-d164d68a9919" />
+<img width="1917" height="1013" alt="image" src="https://github.com/user-attachments/assets/f1da3e3f-074a-4289-9f8a-410fb59896e4" />
+
+## Cashier Dashboard
+
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/5c3de29e-59af-4223-aaf7-c366f2b32d36" />
+
+<img width="1916" height="1012" alt="image" src="https://github.com/user-attachments/assets/78778d07-b66b-4b32-b4b0-74f6c49bdf3d" />
+
+## Reciept Generation
+
+<img width="1912" height="1010" alt="image" src="https://github.com/user-attachments/assets/5a3973f7-6461-48c4-84a6-c859bcedb0fb" />
 
 ## Deployment
 
