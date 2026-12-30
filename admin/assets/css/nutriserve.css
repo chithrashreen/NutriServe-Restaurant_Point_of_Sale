@@ -1,0 +1,23 @@
+/* NutriServe Sidebar Logo */
+.navbar-vertical .navbar-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.navbar-vertical .navbar-brand .navbar-brand-img {
+    width: 200px !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain;
+}
+
+/* Mobile sidebar logo */
+.navbar-vertical .collapse-brand img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}

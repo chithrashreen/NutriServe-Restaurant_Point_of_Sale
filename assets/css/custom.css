@@ -1,0 +1,51 @@
+<style>
+.container-diet {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.08);
+}
+
+.container-diet h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2a9d8f;
+}
+
+.form-control {
+    border-radius: 8px;
+    margin-bottom: 18px;
+    padding: 12px;
+}
+
+.btn-diet {
+    background: #e76f51;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.btn-diet:hover {
+    background: #2a9d8f;
+    transform: scale(1.02);
+}
+
+.diet-result {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f0fdf4;
+    border-left: 5px solid #2a9d8f;
+    border-radius: 10px;
+}
+
+.diet-result h4 {
+    color: #2a9d8f;
+    margin-bottom: 15px;
+}
+</style>
