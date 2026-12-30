@@ -136,6 +136,21 @@ NutriServe is a web-based Restaurant Management and Point of Sale (POS) System d
 
 <img width="1912" height="1010" alt="image" src="https://github.com/user-attachments/assets/5a3973f7-6461-48c4-84a6-c859bcedb0fb" />
 
+## Admin Dashboard
+<img width="1912" height="1011" alt="image" src="https://github.com/user-attachments/assets/ad0f4c94-c0e3-4949-9238-7a859175aad9" />
+
+## Product Management
+
+<img width="1917" height="1010" alt="image" src="https://github.com/user-attachments/assets/e73d6e19-8f93-4f12-9817-ddc381aba814" />
+
+## Order Management
+
+<img width="1917" height="1013" alt="image" src="https://github.com/user-attachments/assets/634a78f9-8854-4e49-a51d-a15346005af0" />
+
+## Staff Management
+
+<img width="1915" height="1018" alt="image" src="https://github.com/user-attachments/assets/4056a855-9641-47c7-920e-f0cb39c6dbdc" />
+
 ## Deployment
 
 NutriServe is deployed and accessible through its live hosting environment.
